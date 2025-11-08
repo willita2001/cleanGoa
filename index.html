@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanGoa - Keeping Goa Beautiful</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    <span>CleanGoa</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-link active-link" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="pollution-control">Pollution Control</a></li>
+                    <li><a href="#" class="nav-link" data-page="complain">Complain</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About Us</a></li>
+                    <li><a href="#" class="nav-link" data-page="login">Login</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="container">
+                <h1>Keeping Goa Beautiful</h1>
+                <p>Join our mission to preserve the natural beauty of Goa through sustainable practices and community involvement.</p>
+                <button class="btn btn-primary">Get Involved</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="features" style="padding: 80px 0;">
+                <h2 style="text-align: center; margin-bottom: 50px; color: var(--primary);">Our Initiatives</h2>
+                <div class="control-methods">
+                    <div class="card">
+                        <i class="fas fa-recycle method-icon"></i>
+                        <h3>Beach Cleanup</h3>
+                        <p>Regular beach cleanup drives across popular beaches in Goa to maintain cleanliness and protect marine life.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-tree method-icon"></i>
+                        <h3>Afforestation</h3>
+                        <p>Planting native trees and mangroves to restore natural habitats and prevent soil erosion.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-lightbulb method-icon"></i>
+                        <h3>Awareness Programs</h3>
+                        <p>Educational campaigns to raise awareness about pollution and sustainable practices among locals and tourists.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pollution Control Page -->
+    <section id="pollution-control" class="page">
+        <div class="pollution-control">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 20px; color: var(--primary);">Ways to Control Pollution in Goa</h2>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">Goa's natural beauty is its greatest asset. Here are effective methods to control pollution and preserve this paradise.</p>
+                
+                <div class="control-methods">
+                    <div class="method">
+                        <i class="fas fa-water method-icon"></i>
+                        <h3>Water Pollution Control</h3>
+                        <p>Implement proper waste management systems to prevent sewage and industrial waste from entering water bodies. Promote eco-friendly tourism practices.</p>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-wind method-icon"></i>
+                        <h3>Air Quality Management</h3>
+                        <p>Reduce vehicular emissions by promoting public transport and electric vehicles. Implement strict regulations for industries and construction activities.</p>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-trash method-icon"></i>
+                        <h3>Waste Management</h3>
+                        <p>Establish efficient waste segregation and recycling systems. Promote composting and reduce single-use plastics through awareness campaigns.</p>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-seedling method-icon"></i>
+                        <h3>Green Initiatives</h3>
+                        <p>Increase green cover through afforestation. Protect and restore mangroves that act as natural water purifiers and prevent coastal erosion.</p>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-users method-icon"></i>
+                        <h3>Community Participation</h3>
+                        <p>Engage local communities in conservation efforts. Create citizen monitoring groups to report pollution incidents and ensure compliance.</p>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-gavel method-icon"></i>
+                        <h3>Policy Implementation</h3>
+                        <p>Enforce existing environmental laws strictly. Develop new policies that balance tourism development with environmental conservation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complain Page -->
+    <section id="complain" class="page">
+        <div class="container">
+            <div class="complain-form">
+                <h2 style="text-align: center; margin-bottom: 30px; color: var(--primary);">Report Pollution Issues</h2>
+                <p style="text-align: center; margin-bottom: 30px;">Help us keep Goa clean by reporting any pollution issues you encounter.</p>
+                
+                <form id="complainForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location of Issue</label>
+                            <input type="text" id="location" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="issueType">Type of Issue</label>
+                        <select id="issueType" class="form-control" required>
+                            <option value="">Select an issue type</option>
+                            <option value="water-pollution">Water Pollution</option>
+                            <option value="air-pollution">Air Pollution</option>
+                            <option value="waste-management">Improper Waste Management</option>
+                            <option value="deforestation">Deforestation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Issue Description</label>
+                        <textarea id="description" class="form-control" placeholder="Please provide detailed information about the pollution issue..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="evidence">Upload Evidence (Photos/Videos)</label>
+                        <input type="file" id="evidence" class="form-control" multiple>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Report</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Page -->
+    <section id="about" class="page">
+        <div class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About CleanGoa</h2>
+                        <p>CleanGoa is a community-driven initiative dedicated to preserving the natural beauty of Goa through sustainable practices, awareness campaigns, and active participation.</p>
+                        <p>Founded in 2018, we have organized over 200 beach cleanups, planted more than 10,000 trees, and educated thousands of locals and tourists about environmental conservation.</p>
+                        <p>Our mission is to make Goa a model for sustainable tourism and environmental protection, ensuring that future generations can enjoy its pristine beaches, lush forests, and clean waterways.</p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4>Our Office</h4>
+                                    <p>123 Green Street, Panaji, Goa</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>info@cleangoa.org</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1594736797933-d0d69e1e8f53?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="CleanGoa Team">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Page -->
+    <section id="login" class="page">
+        <div class="container">
+            <div class="form-container">
+                <h2 style="text-align: center; margin-bottom: 30px; color: var(--primary);">Login to Your Account</h2>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" style="color: var(--primary); text-decoration: none;">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-bottom: 20px;">Login</button>
+                    
+                    <div style="text-align: center;">
+                        <p>Don't have an account? <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 600;">Sign Up</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CleanGoa</h3>
+                    <p>Dedicated to preserving the natural beauty of Goa through community action and sustainable practices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="pollution-control">Pollution Control</a></li>
+                        <li><a href="#" data-page="complain">Report Issue</a></li>
+                        <li><a href="#" data-page="about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Green Street, Panaji, Goa</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> info@cleangoa.org</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates on our initiatives and events.</p>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your email address">
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 10px;">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 CleanGoa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
